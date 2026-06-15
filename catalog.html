@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ветаптека VetPaw: купить средства от блох и клещей, витамины, препараты для суставов и гигиенические средства для кошек и собак с консультацией ветеринара.">
+  <title>Ветаптека для животных - VetPaw</title>
+  <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">VetPaw<span class="brand-dot">.</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Открыть меню">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Услуги клиники</a></li>
+          <li class="nav-item"><a class="nav-link" href="catalog.html">Ветаптека</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog.html">Советы</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacts.html">Контакты</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero hero-small hero-pharmacy d-flex align-items-center">
+    <div class="container py-5">
+      <div class="col-lg-8">
+        <span class="badge badge-soft mb-3">ветеринарная аптека</span>
+        <h1 class="display-4 fw-bold text-white">Ветаптека для животных</h1>
+        <p class="lead text-white-80">Сертифицированные препараты, витамины и средства гигиены. Подбор товаров по назначению врача или по симптомам.</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="container py-5">
+    
+    <section class="mb-5">
+      <h2 class="fw-bold">Популярные товары ветаптеки</h2>
+      <p class="landing-text">Мы тщательно отбираем ассортимент: в наличии только проверенные бренды с подтвержденной эффективностью. Не уверены, что подходит вашему питомцу? Оставьте заявку, и наш ветеринар бесплатно проконсультирует вас по телефону.</p>
+    </section>
+
+    <section class="mb-5">
+      <h3 class="h4 fw-bold mb-4">Защита от паразитов</h3>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100">
+            <img src="img/stronghhold.png" class="card-img-top" alt="Стронгхолд для кошек">
+            <div class="card-body d-flex flex-column">
+              <span class="badge badge-soft mb-2 align-self-start">Для кошек</span>
+              <h3 class="h5">Стронгхолд 2-5 кг</h3>
+              <p class="card-text flex-grow-1">Комплексная защита от блох, ушных клещей и гельминтов. 3 пипетки.</p>
+              <div class="price mb-3">1 250 ₽</div>
+              <button class="btn btn-vet w-100 js-fill-topic" data-topic="Заказ: Стронгхолд для кошек" data-bs-toggle="modal" data-bs-target="#orderModal">В корзину / Заказать</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100">
+            <img src="img/bravecto.png" class="card-img-top" alt="Бравекто для собак">
+            <div class="card-body d-flex flex-column">
+              <span class="badge badge-soft mb-2 align-self-start">Для собак</span>
+              <h3 class="h5">Бравекто (жевательные таблетки)</h3>
+              <p class="card-text flex-grow-1">Защита от блох и клещей на 12 недель. Быстрое действие и безопасность.</p>
+              <div class="price mb-3">1 890 ₽</div>
+              <button class="btn btn-vet w-100 js-fill-topic" data-topic="Заказ: Бравекто для собак" data-bs-toggle="modal" data-bs-target="#orderModal">В корзину / Заказать</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100">
+            <img src="img/osheinik.png" class="card-img-top" alt="Ошейник от блох">
+            <div class="card-body d-flex flex-column">
+              <span class="badge badge-soft mb-2 align-self-start">Универсальный</span>
+              <h3 class="h5">Ошейник Foresto от клещей и блох</h3>
+              <p class="card-text flex-grow-1">Длительная защита до 8 месяцев. Водостойкий, без запаха.</p>
+              <div class="price mb-3">2 100 ₽</div>
+              <button class="btn btn-vet w-100 js-fill-topic" data-topic="Заказ: Ошейник Foresto" data-bs-toggle="modal" data-bs-target="#orderModal">В корзину / Заказать</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="mb-5">
+      <h3 class="h4 fw-bold mb-4">Витамины и добавки</h3>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100">
+            <img src="img/skin.png" class="card-img-top" alt="Витамины для шерсти">
+            <div class="card-body d-flex flex-column">
+              <span class="badge badge-soft mb-2 align-self-start">Шерсть и кожа</span>
+              <h3 class="h5">Beaphar Biotin (Биотин)</h3>
+              <p class="card-text flex-grow-1">Лакомство с биотином для предотвращения выпадения шерсти у кошек и собак.</p>
+              <div class="price mb-3">850 ₽</div>
+              <button class="btn btn-vet w-100 js-fill-topic" data-topic="Заказ: Beaphar Biotin" data-bs-toggle="modal" data-bs-target="#orderModal">В корзину / Заказать</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100">
+            <img src="img/bon.png" class="card-img-top" alt="Хондропротектор">
+            <div class="card-body d-flex flex-column">
+              <span class="badge badge-soft mb-2 align-self-start">Суставы</span>
+              <h3 class="h5">Хондроитин и Глюкозамин</h3>
+              <p class="card-text flex-grow-1">Поддержка хрящевой ткани для пожилых животных и крупных пород.</p>
+              <div class="price mb-3">1 100 ₽</div>
+              <button class="btn btn-vet w-100 js-fill-topic" data-topic="Заказ: Хондроитин и Глюкозамин" data-bs-toggle="modal" data-bs-target="#orderModal">В корзину / Заказать</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100">
+            <img src="img/prokolin.png" class="card-img-top" alt="Пробиотик для животных">
+            <div class="card-body d-flex flex-column">
+              <span class="badge badge-soft mb-2 align-self-start">Пищеварение</span>
+              <h3 class="h5">Pro-Kolin (Про-Колин)</h3>
+              <p class="card-text flex-grow-1">Паста-пробиотик для нормализации микрофлоры при диарее и стрессе.</p>
+              <div class="price mb-3">1 450 ₽</div>
+              <button class="btn btn-vet w-100 js-fill-topic" data-topic="Заказ: Pro-Kolin" data-bs-toggle="modal" data-bs-target="#orderModal">В корзину / Заказать</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="mb-5">
+      <h3 class="h4 fw-bold mb-4">Гигиена и уход</h3>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100">
+            <img src="img/ears.png" class="card-img-top" alt="Лосьон для ушей">
+            <div class="card-body d-flex flex-column">
+              <span class="badge badge-soft mb-2 align-self-start">Уши</span>
+              <h3 class="h5">Лосьон для чистки ушей "Ear Clean"</h3>
+              <p class="card-text flex-grow-1">Мягкое удаление серы и загрязнений, профилактика отитов. 120 мл.</p>
+              <div class="price mb-3">690 ₽</div>
+              <button class="btn btn-vet w-100 js-fill-topic" data-topic="Заказ: Лосьон Ear Clean" data-bs-toggle="modal" data-bs-target="#orderModal">В корзину / Заказать</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100">
+            <img src="img/shampoo.png" class="card-img-top" alt="Шампунь для собак">
+            <div class="card-body d-flex flex-column">
+              <span class="badge badge-soft mb-2 align-self-start">Шерсть</span>
+              <h3 class="h5">Гипоаллергенный шампунь</h3>
+              <p class="card-text flex-grow-1">Бережное очищение для животных с чувствительной кожей. Без отдушек.</p>
+              <div class="price mb-3">550 ₽</div>
+              <button class="btn btn-vet w-100 js-fill-topic" data-topic="Заказ: Гипоаллергенный шампунь" data-bs-toggle="modal" data-bs-target="#orderModal">В корзину / Заказать</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100">
+            <img src="img/nails.png" class="card-img-top" alt="Когтерез">
+            <div class="card-body d-flex flex-column">
+              <span class="badge badge-soft mb-2 align-self-start">Инструменты</span>
+              <h3 class="h5">Когтерез-секатор для кошек</h3>
+              <p class="card-text flex-grow-1">Нержавеющая сталь, безопасная фиксация, удобная ручка.</p>
+              <div class="price mb-3">490 ₽</div>
+              <button class="btn btn-vet w-100 js-fill-topic" data-topic="Заказ: Когтерез-секатор" data-bs-toggle="modal" data-bs-target="#orderModal">В корзину / Заказать</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="rounded-panel bg-white p-4 p-md-5">
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-7">
+          <h2 class="fw-bold">Нужна помощь с выбором препарата?</h2>
+          <p class="landing-text mb-0">Не занимайтесь самолечением. Если вы не знаете точный диагноз или дозировку, наши ветеринарные врачи помогут подобрать безопасный и эффективный препарат именно для вашего питомца, учитывая его возраст, вес и историю болезней.</p>
+        </div>
+        <div class="col-lg-5">
+          <ul class="seo-list mb-0">
+            <li>Запрос: <strong>ветаптека для животных онлайн</strong></li>
+            <li>Запрос: <strong>купить капли от блох для кошек</strong></li>
+            <li>Запрос: <strong>витамины для суставов собак</strong></li>
+            <li>Запрос: <strong>консультация ветеринара по препаратам</strong></li>
+          </ul>
+          <button class="btn btn-vet mt-3 js-fill-topic" data-topic="Консультация по препаратам" data-bs-toggle="modal" data-bs-target="#orderModal">Получить консультацию врача</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer text-white py-4">
+    <div class="container d-flex flex-column flex-md-row justify-content-between gap-2">
+      <span class="fw-bold">VetPaw</span>
+      <span class="text-white-80">Ветеринарная клиника и магазин заботы о питомцах</span>
+    </div>
+  </footer>
+
+  <div class="modal fade" id="orderModal" tabindex="-1" aria-labelledby="orderModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title fs-5" id="orderModalLabel">Оформление заказа или консультация</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+        </div>
+        <div class="modal-body">
+          <form>
+            <div class="mb-3">
+              <label class="form-label" for="modalName">Имя</label>
+              <input class="form-control" id="modalName" type="text" name="name" autocomplete="name" placeholder="Введите имя" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label" for="modalPhone">Телефон</label>
+              <input class="form-control" id="modalPhone" type="tel" name="phone" autocomplete="tel" placeholder="+7 900 000 00 00" pattern="\+?[0-9\s\-]{10,18}" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label" for="modalTopic">Тема обращения / Товар</label>
+              <input class="form-control" id="modalTopic" type="text" name="topic" placeholder="Например, заказать Стронгхолд">
+            </div>
+            <button type="submit" class="btn btn-vet w-100">Отправить заявку</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

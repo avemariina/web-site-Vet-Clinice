@@ -1,0 +1,148 @@
+:root {
+  --vet-ink: #13201c;
+  --vet-green: #2f7d67;
+  --vet-mint: #d8efe7;
+  --vet-sage: #f2f7f4;
+  --vet-coral: #ff8f70;
+}
+
+body {
+  color: var(--vet-ink);
+  background: var(--vet-sage);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar-brand {
+  letter-spacing: 0;
+}
+
+.brand-dot {
+  color: var(--vet-coral);
+}
+
+.hero {
+  min-height: 620px;
+  background:
+    linear-gradient(90deg, rgba(19, 32, 28, 0.72), rgba(19, 32, 28, 0.12)),
+    url("../img/hero-shop.png") center / cover no-repeat;
+}
+
+.hero-small {
+  min-height: 360px;
+}
+
+.hero-food {
+  background:
+    linear-gradient(90deg, rgba(19, 32, 28, 0.68), rgba(19, 32, 28, 0.1)),
+    url("../img/food.png") center / cover no-repeat;
+}
+
+.hero-pharmacy {
+  background:
+    linear-gradient(90deg, rgba(19, 32, 28, 0.68), rgba(19, 32, 28, 0.1)),
+    url("../img/pharmacy.png") center / cover no-repeat;
+}
+
+.hero-blog {
+  background:
+    linear-gradient(90deg, rgba(19, 32, 28, 0.68), rgba(19, 32, 28, 0.1)),
+    url("../img/vet.png") center / cover no-repeat;
+}
+
+.hero-contacts {
+  background:
+    linear-gradient(90deg, rgba(19, 32, 28, 0.68), rgba(19, 32, 28, 0.1)),
+    url("../img/care.png") center / cover no-repeat;
+}
+
+.text-white-80 {
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.btn-vet {
+  color: #fff;
+  background: var(--vet-green);
+  border-color: var(--vet-green);
+}
+
+.btn-vet:hover {
+  color: #fff;
+  background: #246450;
+  border-color: #246450;
+}
+
+.badge-soft {
+  color: var(--vet-green);
+  background: var(--vet-mint);
+}
+
+.section-title {
+  max-width: 760px;
+}
+
+.card,
+.rounded-panel {
+  border: 0;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 22px 60px rgba(19, 32, 28, 0.12);
+}
+
+.card-img-top,
+.product-img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.carousel-img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  filter: brightness(0.72);
+}
+
+.feature-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  color: #fff;
+  background: var(--vet-green);
+  font-weight: 800;
+}
+
+.landing-text {
+  font-size: 1.08rem;
+  line-height: 1.7;
+}
+
+.price {
+  color: var(--vet-green);
+  font-size: 1.35rem;
+  font-weight: 800;
+}
+
+.seo-list li {
+  margin-bottom: 0.45rem;
+}
+
+.footer {
+  background: #13201c;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    min-height: 560px;
+  }
+
+  .hero-small {
+    min-height: 340px;
+  }
+
+  .carousel-img {
+    height: 300px;
+  }
+}

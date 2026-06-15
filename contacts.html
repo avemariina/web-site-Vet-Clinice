@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Контакты ветеринарного магазина VetPaw: адрес, график, телефон и форма обратной связи.">
+  <title>Контакты VetPaw</title>
+  <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm"><div class="container"><a class="navbar-brand fw-bold" href="index.html">VetPaw<span class="brand-dot">.</span></a><button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Открыть меню"><span class="navbar-toggler-icon"></span></button><div class="collapse navbar-collapse" id="nav"><ul class="navbar-nav ms-auto"><li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li><li class="nav-item"><a class="nav-link" href="catalog.html">Корма</a></li><li class="nav-item"><a class="nav-link" href="pharmacy.html">Ветаптека</a></li><li class="nav-item"><a class="nav-link" href="blog.html">Советы</a></li><li class="nav-item"><a class="nav-link active" href="contacts.html">Контакты</a></li></ul></div></div></nav>
+  <header class="hero hero-small hero-contacts d-flex align-items-center"><div class="container py-5"><div class="col-lg-8"><span class="badge badge-soft mb-3">связь с магазином</span><h1 class="display-4 fw-bold text-white">Контакты ветеринарного магазина</h1><p class="lead text-white-80">Оставьте заявку, и консультант поможет подобрать товар для вашего питомца.</p></div></div></header>
+  <main class="container py-5">
+    <div class="row g-4">
+      <div class="col-lg-5"><div class="rounded-panel bg-white p-4 h-100"><h2 class="fw-bold">VetPaw</h2><p class="landing-text">Адрес: Москва, Зеленая улица, 8<br>Телефон: +7 900 000 00 00<br>График: ежедневно 10:00-21:00</p><button class="btn btn-vet js-fill-topic" data-topic="Обратный звонок" data-bs-toggle="modal" data-bs-target="#orderModal">Заказать звонок</button></div></div>
+      <div class="col-lg-7"><form class="rounded-panel bg-white p-4"><div class="mb-3"><label class="form-label" for="name">Имя</label><input class="form-control" id="name" type="text" required></div><div class="mb-3"><label class="form-label" for="email">Email</label><input class="form-control" id="email" type="email" placeholder="mail@example.ru" required></div><div class="mb-3"><label class="form-label" for="message">Сообщение</label><textarea class="form-control" id="message" rows="4"></textarea></div><button class="btn btn-vet" type="submit">Отправить</button></form></div>
+    </div>
+  </main>
+  <footer class="footer text-white py-4"><div class="container d-flex justify-content-between"><span class="fw-bold">VetPaw</span><span class="text-white-80">Контакты</span></div></footer>
+  <div class="modal fade" id="orderModal" tabindex="-1" aria-labelledby="orderModalLabel" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><div class="modal-content"><div class="modal-header"><h2 class="modal-title fs-5" id="orderModalLabel">Заявка на консультацию</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button></div><div class="modal-body"><form><div class="mb-3"><label class="form-label" for="modalName">Имя</label><input class="form-control" id="modalName" type="text" required></div><div class="mb-3"><label class="form-label" for="modalPhone">Телефон</label><input class="form-control" id="modalPhone" type="tel" pattern="\\+?[0-9\\s\\-]{10,18}" required></div><div class="mb-3"><label class="form-label" for="modalTopic">Тема</label><input class="form-control" id="modalTopic" type="text"></div><button class="btn btn-vet w-100" type="submit">Отправить заявку</button></form></div></div></div></div>
+  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script><script src="js/script.js"></script>
+</body>
+</html>

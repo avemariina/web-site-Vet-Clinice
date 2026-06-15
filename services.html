@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Услуги ветеринарной клиники VetPaw: терапия, вакцинация, хирургия, лабораторная диагностика и груминг для кошек и собак. Профессиональный подход и современное оборудование.">
+    <title>Услуги ветеринарной клиники - VetPaw</title>
+    <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+        <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">VetPaw<span class="brand-dot">.</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Открыть меню">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="nav">
+            <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+            <li class="nav-item"><a class="nav-link active" href="services.html">Услуги клиники</a></li>
+            <li class="nav-item"><a class="nav-link" href="catalog.html">Ветаптека</a></li>
+            <li class="nav-item"><a class="nav-link" href="blog.html">Советы</a></li>
+            <li class="nav-item"><a class="nav-link" href="contacts.html">Контакты</a></li>
+            </ul>
+        </div>
+        </div>
+    </nav>
+
+    <header class="hero hero-small d-flex align-items-center" style="background: linear-gradient(90deg, rgba(19, 32, 28, 0.72), rgba(19, 32, 28, 0.12)), url('img/vet.png') center / cover no-repeat;">
+        <div class="container py-5">
+        <div class="col-lg-8">
+            <span class="badge badge-soft mb-3">медицинская помощь</span>
+            <h1 class="display-4 fw-bold text-white">Услуги ветеринарной клиники</h1>
+            <p class="lead text-white-80">Комплексная диагностика, лечение и профилактика заболеваний для кошек и собак. Доказательная медицина и забота о каждом пациенте.</p>
+        </div>
+        </div>
+    </header>
+
+    <main class="container py-5">
+
+        <section class="mb-5">
+        <h2 class="fw-bold">Профессиональный подход к здоровью питомца</h2>
+        <p class="landing-text">В клинике VetPaw мы не просто лечим симптомы, а ищем первопричину заболевания. Наши врачи регулярно повышают квалификацию, а клиника оснащена современным диагностическим оборудованием. После приема вы получите не только назначения, но и возможность сразу приобрести рекомендованные препараты или лечебный корм в нашем магазине.</p>
+        </section>
+
+        <section class="row g-4 mb-5">
+        <div class="col-md-6 col-lg-4">
+            <div class="card h-100">
+            <img src="img/vet.png" class="card-img-top" alt="Терапия и осмотр животных">
+            <div class="card-body">
+                <h3 class="h5">Терапия и осмотр</h3>
+                <p>Первичный прием, сбор анамнеза, постановка диагноза и составление плана лечения для кошек и собак.</p>
+                <button class="btn btn-vet w-100 js-fill-topic" data-topic="Запись на терапию" data-bs-toggle="modal" data-bs-target="#orderModal">Записаться</button>
+            </div>
+            </div>
+        </div>
+        
+        <div class="col-md-6 col-lg-4">
+            <div class="card h-100">
+            <img src="img/injection.png" class="card-img-top" alt="Вакцинация и чипирование">
+            <div class="card-body">
+                <h3 class="h5">Вакцинация и чипирование</h3>
+                <p>Плановая вакцинация отечественными и импортными препаратами, оформление ветеринарного паспорта.</p>
+                <button class="btn btn-vet w-100 js-fill-topic" data-topic="Запись на вакцинацию" data-bs-toggle="modal" data-bs-target="#orderModal">Записаться</button>
+            </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+            <div class="card h-100">
+            <img src="img/analysis.png" class="card-img-top" alt="Лабораторная диагностика">
+            <div class="card-body">
+                <h3 class="h5">Лабораторная диагностика</h3>
+                <p>Общие и биохимические анализы крови, мочи, кала. Экспресс-тесты на инфекции прямо в клинике.</p>
+                <button class="btn btn-vet w-100 js-fill-topic" data-topic="Узнать про анализы" data-bs-toggle="modal" data-bs-target="#orderModal">Подробнее</button>
+            </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+            <div class="card h-100">
+            <img src="img/syrgency.png" class="card-img-top" alt="Хирургия">
+            <div class="card-body">
+                <h3 class="h5">Хирургия</h3>
+                <p>Плановые операции (кастрация, стерилизация), удаление новообразований и обработка ран.</p>
+                <button class="btn btn-vet w-100 js-fill-topic" data-topic="Консультация хирурга" data-bs-toggle="modal" data-bs-target="#orderModal">Записаться</button>
+            </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+            <div class="card h-100">
+            <img src="img/stomatology.png" class="card-img-top" alt="Стоматология для животных">
+            <div class="card-body">
+                <h3 class="h5">Стоматология</h3>
+                <p>Ультразвуковая чистка зубов, удаление зубного камня, лечение воспалений десен под седацией.</p>
+                <button class="btn btn-vet w-100 js-fill-topic" data-topic="Запись на стоматологию" data-bs-toggle="modal" data-bs-target="#orderModal">Записаться</button>
+            </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+            <div class="card h-100">
+            <img src="img/beauty.png" class="card-img-top" alt="Груминг и гигиена">
+            <div class="card-body">
+                <h3 class="h5">Груминг и гигиена</h3>
+                <p>Стрижка когтей, чистка ушей и параанальных желез, гигиеническая стрижка без стресса для питомца.</p>
+                <button class="btn btn-vet w-100 js-fill-topic" data-topic="Запись на груминг" data-bs-toggle="modal" data-bs-target="#orderModal">Записаться</button>
+            </div>
+            </div>
+        </div>
+        </section>
+
+        <section class="mb-5">
+        <div class="section-title mb-4">
+            <span class="badge badge-soft mb-2">простой процесс</span>
+            <h2 class="fw-bold">Как проходит прием в VetPaw</h2>
+        </div>
+        <div class="row g-4">
+            <div class="col-md-4">
+            <div class="d-flex align-items-start">
+                <span class="feature-number me-3 flex-shrink-0">1</span>
+                <div>
+                <h3 class="h5 fw-bold">Запись и прием</h3>
+                <p class="text-secondary mb-0">Вы оставляете заявку, мы подтверждаем время. Врач проводит осмотр и обсуждает с вами симптомы.</p>
+                </div>
+            </div>
+            </div>
+            <div class="col-md-4">
+            <div class="d-flex align-items-start">
+                <span class="feature-number me-3 flex-shrink-0">2</span>
+                <div>
+                <h3 class="h5 fw-bold">Диагностика</h3>
+                <p class="text-secondary mb-0">При необходимости сразу в клинике берутся анализы или проводится УЗИ для точной постановки диагноза.</p>
+                </div>
+            </div>
+            </div>
+            <div class="col-md-4">
+            <div class="d-flex align-items-start">
+                <span class="feature-number me-3 flex-shrink-0">3</span>
+                <div>
+                <h3 class="h5 fw-bold">Лечение и рекомендации</h3>
+                <p class="text-secondary mb-0">Вы получаете подробный план лечения. Все назначенные препараты и корма доступны в нашем магазине.</p>
+                </div>
+            </div>
+            </div>
+        </div>
+        </section>
+
+        <section class="rounded-panel bg-white p-4 p-md-5">
+        <div class="row g-4 align-items-center">
+            <div class="col-lg-7">
+            <h2 class="fw-bold">Ветеринарная помощь, которой можно доверять</h2>
+            <p class="landing-text mb-0">Клиника VetPaw создана для того, чтобы закрыть все потребности владельца животного в одном месте. Мы работаем с кошками, собаками и мелкими домашними животными. Наша цель — не только вылечить питомца, но и научить владельца, как предотвратить болезни в будущем с помощью правильного питания и ухода.</p>
+            </div>
+            <div class="col-lg-5">
+            <ul class="seo-list mb-0">
+                <li>Запрос: <strong>ветеринарная клиника для кошек и собак</strong></li>
+                <li>Запрос: <strong>вакцинация и чипирование животных</strong></li>
+                <li>Запрос: <strong>кастрация и стерилизация питомцев</strong></li>
+                <li>Запрос: <strong>анализы и УЗИ для животных</strong></li>
+            </ul>
+            </div>
+        </div>
+        </section>
+    </main>
+
+    <footer class="footer text-white py-4">
+        <div class="container d-flex flex-column flex-md-row justify-content-between gap-2">
+        <span class="fw-bold">VetPaw</span>
+        <span class="text-white-80">Ветеринарная клиника и магазин заботы о питомцах</span>
+        </div>
+    </footer>
+
+    <div class="modal fade" id="orderModal" tabindex="-1" aria-labelledby="orderModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+            <h2 class="modal-title fs-5" id="orderModalLabel">Запись на прием или консультация</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+            </div>
+            <div class="modal-body">
+            <form>
+                <div class="mb-3">
+                <label class="form-label" for="modalName">Имя</label>
+                <input class="form-control" id="modalName" type="text" name="name" autocomplete="name" placeholder="Введите имя" required>
+                </div>
+                <div class="mb-3">
+                <label class="form-label" for="modalPhone">Телефон</label>
+                <input class="form-control" id="modalPhone" type="tel" name="phone" autocomplete="tel" placeholder="+7 900 000 00 00" pattern="\+?[0-9\s\-]{10,18}" required>
+                </div>
+                <div class="mb-3">
+                <label class="form-label" for="modalTopic">Тема обращения</label>
+                <input class="form-control" id="modalTopic" type="text" name="topic" placeholder="Например, запись на вакцинацию">
+                </div>
+                <button type="submit" class="btn btn-vet w-100">Отправить заявку</button>
+            </form>
+            </div>
+        </div>
+        </div>
+    </div>
+
+    <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
